@@ -23,38 +23,142 @@
       "@type": "WebSite",
       "@id": "https://sassa-osaka.github.io/#website",
       "name": "刷々 sassa",
-      "alternateName": ["sassa", "刷々"],
+      "alternateName": [
+        "sassa",
+        "刷々"
+      ],
       "url": "https://sassa-osaka.github.io/",
       "inLanguage": "ja",
-      "publisher": {"@id": "https://sassa-osaka.github.io/#bookstore"}
+      "publisher": {
+        "@id": "https://sassa-osaka.github.io/#bookstore"
+      }
     },
     {
       "@type": "BookStore",
       "@id": "https://sassa-osaka.github.io/#bookstore",
-      "name": "刷々 sassa",
-      "alternateName": "sassa",
+      "name": "刷々 sassa (art bookstore)",
       "description": "建築・アート・写真集を中心に扱うアートブックストア。不定休（営業日はInstagramにて）。",
-      "url": "https://sassa-osaka.github.io/",
+      "url": "https://sassa-osaka.github.io/books.html",
       "email": "sassa.front@gmail.com",
-      "address": {"@type":"PostalAddress","postalCode":"538-0044","addressCountry":"JP","addressRegion":"大阪府","addressLocality":"大阪市鶴見区","streetAddress":"放出東3-22-3 #F5 2F"},
-      "geo": {"@type":"GeoCoordinates","latitude":34.688976,"longitude":135.5635653},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#F5 (2F), 3-22-3 Hanatenhigashi",
+        "addressLocality": "Tsurumi-ku, Osaka",
+        "addressRegion": "Osaka",
+        "postalCode": "538-0044",
+        "addressCountry": "JP"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.688976,
+        "longitude": 135.5635653
+      },
       "image": "https://sassa-osaka.github.io/images/og.jpg",
-      "sameAs": ["https://www.instagram.com/book_sassa/","https://book-sassa.square.site/"]
+      "sameAs": [
+        "https://www.instagram.com/sassa_bookstore/",
+        "https://book-sassa.square.site/"
+      ]
     },
     {
-      "@type": "LodgingBusiness",
+      "@type": "Hotel",
       "@id": "https://sassa-osaka.github.io/#stay",
-      "name": "刷々 sassa（宿）",
-      "description": "商店街に残る木造長屋を改修した、一日一組の宿。約27㎡・クイーンベッド。",
+      "name": "刷々 sassa",
+      "alternateName": [
+        "sassa",
+        "刷々",
+        "sassa Hanaten"
+      ],
+      "description": "A one-group-per-day ryokan (licensed inn) in a renovated wooden row house, upstairs from a glass studio in Hanaten, Osaka. About 27 m² with earthen walls and a quiet, dim room for reading and doing nothing. Next to the art bookstore sassa. 2 min walk from JR Hanaten Station, 15 min from Shin-Osaka with no transfer.",
       "url": "https://sassa-osaka.github.io/stay.html",
+      "image": [
+        "https://sassa-osaka.github.io/images/hero-stay.jpg",
+        "https://sassa-osaka.github.io/images/stay-wide.jpg",
+        "https://sassa-osaka.github.io/images/stay-3.jpg",
+        "https://sassa-osaka.github.io/images/stay-4.jpg",
+        "https://sassa-osaka.github.io/images/stay-5.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#F5 (2F), 3-22-3 Hanatenhigashi",
+        "addressLocality": "Tsurumi-ku, Osaka",
+        "addressRegion": "Osaka",
+        "postalCode": "538-0044",
+        "addressCountry": "JP"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.688976,
+        "longitude": 135.5635653
+      },
       "email": "sassa.front@gmail.com",
       "checkinTime": "16:00",
       "checkoutTime": "11:00",
       "numberOfRooms": 1,
-      "address": {"@type":"PostalAddress","postalCode":"538-0044","addressCountry":"JP","addressRegion":"大阪府","addressLocality":"大阪市鶴見区","streetAddress":"放出東3-22-3 #F5 2F"},
-      "geo": {"@type":"GeoCoordinates","latitude":34.688976,"longitude":135.5635653},
-      "image": "https://sassa-osaka.github.io/images/hero-stay.jpg",
-      "sameAs": ["https://airbnb.jp/h/sassa-osaka","https://www.booking.com/hotel/jp/shua-sassa.ja.html","https://www.instagram.com/book_sassa/"]
+      "smokingAllowed": false,
+      "availableLanguage": [
+        "ja",
+        "en"
+      ],
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air conditioning",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Refrigerator",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Electric kettle",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Hair dryer",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private shower room and toilet",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Kitchen",
+          "value": false
+        }
+      ],
+      "containsPlace": {
+        "@type": "HotelRoom",
+        "name": "sassa room",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 27,
+          "unitCode": "MTK"
+        },
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 3
+        },
+        "bed": {
+          "@type": "BedDetails",
+          "typeOfBed": "Queen bed",
+          "numberOfBeds": 1
+        }
+      },
+      "sameAs": [
+        "https://airbnb.jp/h/sassa-osaka",
+        "https://www.booking.com/hotel/jp/shua-sassa.ja.html",
+        "https://www.instagram.com/book_sassa/"
+      ]
     }
   ]
 }

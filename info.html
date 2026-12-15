@@ -15,6 +15,86 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.ico">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I get there?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2 min walk from JR Hanaten Station. From Shin-Osaka it takes about 15 min with no transfer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many guests can stay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Up to 3 guests. The room is best for 2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What time is check-in and check-out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check-in 16:00–20:00, check-out by 11:00. Please contact us in advance for other times."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the room easy to reach with luggage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The room is on the 2nd floor, reached only by a steep staircase in an 80-year-old row house. Large suitcases can be difficult."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we cook in the room?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no kitchen. Cooking and bringing cooking equipment into the room are not allowed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I smoke?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The building is non-smoking. There is a smoking spot just outside the arcade, on the left."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it suitable for small children?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no childproofing, and the windows are lower than usual. Please consider this before booking."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TS4EB0FBYE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TS4EB0FBYE');
+</script>
+<style>
+.faq{margin-top:1rem;border-top:1px solid var(--line);}
+.faq-item{padding:1.5rem 0;border-bottom:1px solid var(--line);}
+.faq-item .q{font-family:var(--jp);font-weight:500;font-size:.92rem;color:var(--paper);}
+.faq-item .q .en{display:block;font-family:var(--en);font-style:italic;font-weight:300;font-size:.8rem;color:var(--mid);margin-top:.2rem;}
+.faq-item .a{font-family:var(--jp);font-size:.86rem;line-height:2.1;color:#c9b3b4;margin-top:.7rem;}
+.faq-item .a .en{display:block;font-family:var(--en);font-weight:300;font-size:.8rem;line-height:1.9;color:var(--mid);margin-top:.3rem;}
+</style>
 </head><body>
 <nav class="nav">
   <a href="index.html" class="logo">刷々<span>sassa</span></a>
@@ -62,7 +142,7 @@
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2C8 2 5 6 5 10c0 5 7 12 7 12s7-7 7-12c0-4-3-8-7-8z"/><circle cx="12" cy="10" r="2.5"/></svg>
       <div class="lb">Airbnb<div class="jp">宿泊予約</div></div><span class="ar">↗</span>
     </a>
-    <a href="https://sassabooks.base.shop/" target="_blank" rel="noopener" class="link-row">
+    <a href="https://book-sassa.square.site/" target="_blank" rel="noopener" class="link-row">
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 6h18l-1.5 12.5a2 2 0 0 1-2 1.5h-11a2 2 0 0 1-2-1.5L3 6z"/><path d="M8 6V4a4 4 0 0 1 8 0v2"/></svg>
       <div class="lb">Online Shop<div class="jp">本のオンラインショップ</div></div><span class="ar">↗</span>
     </a>
@@ -76,12 +156,54 @@
 <section class="section narrow fade">
   <p class="label">Notes & Policy</p>
   <div class="notice">
-    <h3>宿泊について</h3>
-    <p>・一日一組 / チェックイン 16:00〜 ・ チェックアウト 〜11:00<br>・客室は約27㎡、クイーンベッド1台<br>・客室は2階。アクセスは急な階段のみ<br>・小さなお子様向けの安全設備はありません<br>・詳しくはご予約サイト（Airbnb）の規約をご確認ください。</p>
+    <h3>宿泊について / Stay</h3>
+    <p>・一日一組 / チェックイン 16:00〜 ・ チェックアウト 〜11:00<br>・客室は約27㎡、クイーンベッド1台（追加布団あり）<br>・客室は2階。アクセスは急な階段のみ<br>・小さなお子様向けの安全設備はなく、窓が低い位置にあります</p>
+    <p class="en">・One group per day / check-in from 16:00, check-out by 11:00.<br>・About 27 m², one queen bed (extra futon available).<br>・The room is on the 2nd floor, reached only by a steep staircase.<br>・There is no childproofing, and the windows are lower than usual.</p>
+  </div>
+  <div class="notice" id="cancel">
+    <h3>キャンセルについて / Cancellation</h3>
+    <p>・Airbnb・Booking.com でのご予約は、各予約サイトの規定に従います。<br>・当館へ直接ご予約の場合：宿泊日の14日前までは全額、13〜7日前は50%を返金します。6日前以降の返金はありません。</p>
+    <p class="en">・Bookings made on Airbnb or Booking.com follow each site's policy.<br>・Direct bookings: full refund up to 14 days before arrival, 50% refund 7–13 days before, no refund within 6 days.</p>
   </div>
   <div class="notice">
-    <h3>本屋について</h3>
+    <h3>本屋について / Bookstore</h3>
     <p>・不定休です。営業日はInstagramにてお知らせします。<br>・営業日以外のご来店をご希望の際は、可能な限り対応いたします。ご希望の日時がございましたら、お気軽にDMまたはメールにてご相談ください。<br>・展示やイベント開催中は入場制限をする場合があります。</p>
+    <p class="en">・Open on irregular days, announced on Instagram.<br>・If you would like to visit on another day, we will do our best. Please send us a DM or email.<br>・Entry may be limited during exhibitions or events.</p>
+  </div>
+</section>
+
+<section class="section narrow fade" id="faq">
+  <p class="label">FAQ</p>
+  <h2>よくある質問</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <p class="q">Q. 行き方は？<span class="en">How do I get there?</span></p>
+      <p class="a">JR放出駅から徒歩2分。新大阪から乗り換えなしで約15分です。<span class="en">2 min walk from JR Hanaten Station. From Shin-Osaka it takes about 15 min with no transfer.</span></p>
+    </div>
+    <div class="faq-item">
+      <p class="q">Q. 何名まで泊まれますか？<span class="en">How many guests can stay?</span></p>
+      <p class="a">最大3名です。2名でのご利用がおすすめです。<span class="en">Up to 3 guests. The room is best for 2.</span></p>
+    </div>
+    <div class="faq-item">
+      <p class="q">Q. チェックイン・チェックアウトの時間は？<span class="en">What time is check-in and check-out?</span></p>
+      <p class="a">チェックイン16:00〜20:00、チェックアウト11:00です。時間外は事前にご相談ください。<span class="en">Check-in 16:00–20:00, check-out by 11:00. Please contact us in advance for other times.</span></p>
+    </div>
+    <div class="faq-item">
+      <p class="q">Q. 大きな荷物でも大丈夫？<span class="en">Is the room easy to reach with luggage?</span></p>
+      <p class="a">客室は築約80年の長屋の2階で、急な階段のみです。大きなスーツケースはご注意ください。<span class="en">The room is on the 2nd floor, reached only by a steep staircase in an 80-year-old row house. Large suitcases can be difficult.</span></p>
+    </div>
+    <div class="faq-item">
+      <p class="q">Q. 部屋で料理はできますか？<span class="en">Can we cook in the room?</span></p>
+      <p class="a">キッチンはありません。室内での調理と調理器具の持ち込みはご遠慮ください。<span class="en">There is no kitchen. Cooking and bringing cooking equipment into the room are not allowed.</span></p>
+    </div>
+    <div class="faq-item">
+      <p class="q">Q. たばこは吸えますか？<span class="en">Can I smoke?</span></p>
+      <p class="a">館内は禁煙です。喫煙場所はアーケードを抜けた左手にあります。<span class="en">The building is non-smoking. There is a smoking spot just outside the arcade, on the left.</span></p>
+    </div>
+    <div class="faq-item">
+      <p class="q">Q. 小さな子ども連れでも泊まれますか？<span class="en">Is it suitable for small children?</span></p>
+      <p class="a">子ども向けの安全設備はなく、窓が低い位置にあります。ご予約前にご確認ください。<span class="en">There is no childproofing, and the windows are lower than usual. Please consider this before booking.</span></p>
+    </div>
   </div>
 </section>
 
